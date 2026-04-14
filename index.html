@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinicius Windmoller — Portfólio</title>
+  <meta name="description" content="Portfólio pessoal de Vinicius Windmoller — desenvolvedor e projetos pessoais." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#home">VW</a>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#skills">Skills</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Olá, eu sou</p>
+        <h1>Vinicius Windmoller</h1>
+        <h2 class="tagline">Desenvolvedor &amp; construtor de ideias</h2>
+        <p class="lead">
+          Transformo problemas em software. Aqui estão alguns dos meus projetos pessoais,
+          experimentos e coisas que venho aprendendo.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+          <a class="btn btn-ghost" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section-title">Sobre mim</h2>
+        <div class="about-grid">
+          <div>
+            <p>
+              Sou o <strong>Vinicius Windmoller</strong>, apaixonado por tecnologia, design
+              e por resolver problemas reais com código. Gosto de explorar áreas diferentes:
+              desenvolvimento web, automações, inteligência artificial e ferramentas que
+              tornam o dia a dia mais simples.
+            </p>
+            <p>
+              Este site reúne meus projetos pessoais — cada um deles é uma oportunidade
+              de aprender algo novo e compartilhar com a comunidade.
+            </p>
+          </div>
+          <ul class="facts">
+            <li><span>📍</span> Brasil</li>
+            <li><span>💻</span> Desenvolvimento Full-Stack</li>
+            <li><span>🧠</span> Sempre aprendendo</li>
+            <li><span>☕</span> Movido a café</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Projetos</h2>
+        <p class="section-sub">Uma seleção dos meus trabalhos recentes.</p>
+
+        <div class="projects">
+          <article class="card">
+            <div class="card-top">
+              <span class="chip">Web</span>
+            </div>
+            <h3>Projeto Um</h3>
+            <p>
+              Descrição curta do projeto. Explique o problema que ele resolve,
+              a stack utilizada e o que você aprendeu.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="links">
+              <a href="#" target="_blank" rel="noopener">Ver código →</a>
+              <a href="#" target="_blank" rel="noopener">Demo →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="chip">App</span>
+            </div>
+            <h3>Projeto Dois</h3>
+            <p>
+              Outro projeto interessante. Substitua este texto por uma descrição
+              do seu projeto real, com foco no impacto.
+            </p>
+            <div class="tags">
+              <span>React</span><span>Node</span><span>API</span>
+            </div>
+            <div class="links">
+              <a href="#" target="_blank" rel="noopener">Ver código →</a>
+              <a href="#" target="_blank" rel="noopener">Demo →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="chip">IA</span>
+            </div>
+            <h3>Projeto Três</h3>
+            <p>
+              Experimento com inteligência artificial. Conte o que você construiu,
+              quais modelos utilizou e quais os resultados.
+            </p>
+            <div class="tags">
+              <span>Python</span><span>LLM</span><span>Prompt</span>
+            </div>
+            <div class="links">
+              <a href="#" target="_blank" rel="noopener">Ver código →</a>
+              <a href="#" target="_blank" rel="noopener">Demo →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>Python</span>
+          <span>React</span>
+          <span>Node.js</span>
+          <span>HTML &amp; CSS</span>
+          <span>Git</span>
+          <span>SQL</span>
+          <span>APIs REST</span>
+          <span>IA / LLMs</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section alt">
+      <div class="container contact">
+        <h2 class="section-title">Vamos conversar?</h2>
+        <p class="section-sub">
+          Tem um projeto, ideia ou só quer trocar uma ideia? Me chama.
+        </p>
+        <div class="social">
+          <a href="mailto:seuemail@exemplo.com">📧 Email</a>
+          <a href="https://github.com/" target="_blank" rel="noopener">💻 GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">💼 LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Vinicius Windmoller. Feito com ♥ e código.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
